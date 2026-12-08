@@ -3,7 +3,7 @@
 **Purpose:** Define how security issues should be reported and handled.
 **Status:** Active baseline
 **Owner:** Aletheore maintainers
-**Related Documents:** [Security tab](https://github.com/Aletheore/Aletheore/security), [Private advisory form](https://github.com/Aletheore/Aletheore/security/advisories/new), [docs/operations/DATA-HANDLING.md](docs/operations/DATA-HANDLING.md)
+**Related Documents:** [Security tab](https://github.com/Aletheore/Aletheore/security), [docs/operations/DATA-HANDLING.md](docs/operations/DATA-HANDLING.md)
 **Last Updated:** 2026-08-10
 
 ## Purpose
